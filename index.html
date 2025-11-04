@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Localisation du Lieu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="overlay">
+            <h1 class="animated-title">Phase A6 du Projet CIMS</h1>
+            <p>Trouvez facilement notre emplacement et contactez-nous.</p>
+            <a href="#contact" class="cta-btn">Contactez-nous</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="map-section">
+            <div id="map"></div>
+            <button id="get-directions" class="floating-btn">📍 Obtenir l'itinéraire</button>
+        </section>
+
+        <section id="contact">
+            <h2>Contactez-nous</h2>
+            <form id="contact-form">
+                <input type="text" name="name" placeholder="Votre nom" required>
+                <input type="email" name="email" placeholder="Votre email" required>
+                <textarea name="message" placeholder="Votre message" required></textarea>
+                <button type="submit">Envoyer</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 MAGUI DIGITAL SERVICE</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
